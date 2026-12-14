@@ -1,0 +1,54 @@
+1
+00:00:00,000 --> 00:00:15,000
+Hello everyone, I am Ganesh Kailas Jarhad, Data Science Intern at SaiKet Systems.
+Today I am presenting my end-to-end project: Customer Churn Analysis and Prediction.
+
+2
+00:00:15,000 --> 00:00:35,000
+Retaining an existing telecom customer is far more cost-effective than acquiring a new one.
+In this project, we analyze real customer data, segment high-risk accounts, train ML models, and deploy a Streamlit dashboard.
+
+3
+00:00:35,000 --> 00:00:55,000
+We used the IBM Telco Customer Churn dataset with 7,043 customers and 21 attributes.
+In Task 1, we verified zero duplicates and imputed 11 blank TotalCharges entries (tenure = 0) with $0.00.
+
+4
+00:00:55,000 --> 00:01:15,000
+To prevent data leakage, we applied a stratified 80/20 train-test split before fitting StandardScaler and OneHotEncoder.
+
+5
+00:01:15,000 --> 00:01:40,000
+In Task 2, EDA revealed a 26.54% overall churn rate (1,869 churned customers, $139,130.85/month lost revenue).
+Month-to-month contracts churn at 42.71% versus only 2.83% for two-year contracts.
+
+6
+00:01:40,000 --> 00:02:05,000
+Electronic Check users churn at 45.29%, and churned customers average 17.98 months tenure versus 37.57 months for retained users.
+
+7
+00:02:05,000 --> 00:02:30,000
+In Task 3, K-Means clustering (k=4, silhouette 0.398) grouped customers into four distinct behavioral segments.
+
+8
+00:02:30,000 --> 00:02:50,000
+We isolated 2,104 High-Value At-Risk customers ($70+/mo, Month-to-month) with a 52.80% churn rate and $96,996.80/mo lost.
+
+9
+00:02:50,000 --> 00:03:20,000
+In Tasks 4 and 5, we tuned Logistic Regression, Decision Tree, Random Forest, and XGBoost via 5-fold Stratified GridSearchCV.
+XGBoost led with 0.8450 Test ROC-AUC and 81.55% Recall, catching 305 of 374 test churners.
+
+10
+00:03:20,000 --> 00:03:45,000
+Permutation importance confirmed tenure, contract type, internet service, and electronic check payments as top churn drivers.
+
+11
+00:03:45,000 --> 00:04:30,000
+Our interactive Streamlit dashboard provides global filters, KPIs, segment views, and a Live Churn Prediction gauge.
+For a 6-month Fiber Optic month-to-month customer at $85/month, XGBoost predicts 82.58% churn risk.
+
+12
+00:04:30,000 --> 00:05:05,000
+In Task 6, we recommended loyalty discounts, auto-pay incentives, and tech support bundles.
+Assumption-based scenarios estimate $150,261 to $354,784 in net annual savings. Thank you!

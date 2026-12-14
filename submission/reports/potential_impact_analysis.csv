@@ -1,0 +1,4 @@
+Scenario,Assumed_Churn_Reduction_Pct,Assumed_Offer_Cost_Pct_of_Saved_Rev,Customers_Retained,Projected_Churn_Rate_Pct,Gross_Monthly_Revenue_Saved,Net_Monthly_Revenue_Saved,Net_Annual_Revenue_Saved
+Conservative (10% churn reduction),10.0,10.0,187,23.88,13913.09,12521.78,150261.32
+Moderate (18% churn reduction),18.0,12.0,336,21.77,25043.55,22038.33,264459.92
+Target / Stretch (25% churn reduction),25.0,15.0,467,19.91,34782.71,29565.31,354783.67

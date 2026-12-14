@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Environment variables & secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Large media & temporary render files
+*.mp4
+*.webm
+*.mp3
+submission/video/frames/
+submission/video/temp_*
+.matplotlib_cache/

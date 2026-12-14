@@ -1,0 +1,5 @@
+Cluster,SegmentName,customer_count,churn_count,churn_rate_pct,avg_tenure,avg_monthly_charges,avg_total_charges,monthly_revenue,customer_share_pct
+2,High-Value At-Risk (M2M Premium),2640,1238,46.89,22.23,83.6,1903.84,220697.45,37.48
+1,Budget New / Low-Spend,1695,457,26.96,11.27,34.96,400.4,59252.8,24.07
+0,Loyal Premium Champions,1582,152,9.61,61.16,90.65,5563.56,143409.7,22.46
+3,Loyal Budget Long-Term,1126,22,1.95,47.46,29.09,1376.38,32756.65,15.99

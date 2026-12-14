@@ -1,0 +1,2 @@
+cohort,customer_count,share_of_total_pct,churned_count,churn_rate_pct,avg_tenure_months,avg_monthly_charges,monthly_revenue_total,monthly_revenue_from_churned
+High-Value At-Risk (MonthlyCharges >= $70 & Month-to-month),2104,29.87,1111,52.8,22.29,87.46,184014.8,96996.8
