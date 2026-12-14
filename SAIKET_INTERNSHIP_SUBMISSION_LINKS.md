@@ -38,16 +38,17 @@
 ## D. Project Demonstration Video
 
 - **Local Verified File:** `D:\React\SaiKet_Data_Science_Internship\submission\video\Customer_Churn_Demonstration.mp4` (`14.7 MB`, `1920×1080`, `00:05:39`, AI English narration + live Streamlit recording + burned-in subtitles)
-- **Target Google Drive Folder:** https://drive.google.com/drive/folders/1WjmctSNz57qNd-suLq06t70U-en1hjbZ?usp=sharing
-- **Shareable Video URL:** *Pending manual upload (Google Drive / YouTube authentication is not connected in this session).*
+- **SaiKet Reference Folder (Read-Only):** https://drive.google.com/drive/folders/1WjmctSNz57qNd-suLq06t70U-en1hjbZ?usp=sharing *(contains `SKS Data Science.pdf` and raw dataset; upload blocked by `insufficientParentPermissions`)*
+- **Your Dedicated Drive Submission Folder (Created in `ganeshjarhad146@gmail.com`):** https://drive.google.com/drive/folders/1DroFbE5pqxtWVe7FbeHk7Yi6GRwAMEGp
+- **Shareable Video URL:** *Pending manual drag-and-drop upload (automated `gdrive` CLI upload hit Google Drive API's shared OAuth project `RATE_LIMIT_EXCEEDED`).*
 
 ### How to Create the Google Drive Shareable Video Link (Without Making Your Entire Drive Public)
-1. Open your **Internship Project Folder**: https://drive.google.com/drive/folders/1WjmctSNz57qNd-suLq06t70U-en1hjbZ?usp=sharing
+1. Open your dedicated submission folder: https://drive.google.com/drive/folders/1DroFbE5pqxtWVe7FbeHk7Yi6GRwAMEGp
 2. Click **+ New → File upload** and select:
    `D:\React\SaiKet_Data_Science_Internship\submission\video\Customer_Churn_Demonstration.mp4`
 3. Once uploaded, right-click `Customer_Churn_Demonstration.mp4` → **Share → Share**.
 4. Under **General access**, change **Restricted** to **Anyone with the link** with role **Viewer**.
-5. Click **Copy link** and paste it into the submission form (and above). *(This shares only that file/folder, keeping the rest of your Google Drive private.)*
+5. Click **Copy link** and paste it into the [Submission Form](https://forms.gle/WNNmWop1AvLscm847). *(This shares only that file, keeping the rest of your Google Drive private.)*
 
 ---
 
